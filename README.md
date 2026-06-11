@@ -1,9 +1,9 @@
-# 2026 World Cup Prediction Model — Learning Guide
+# 2026 World Cup Prediction Model
 ### A Model Ladder from Equal Probability to GBM Ensemble
 
 ---
 
-## The Big Idea
+## Idea
 
 Each model in this project teaches one new statistical concept.
 They all share the same interface, backtester, and simulator —
